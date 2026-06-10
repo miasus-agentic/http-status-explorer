@@ -1,0 +1,33 @@
+{
+  "name": "http-status-explorer",
+  "version": "1.0.0",
+  "description": "A beautiful CLI tool to explore and understand HTTP status codes",
+  "main": "index.js",
+  "bin": {
+    "http-status": "./cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "http",
+    "status",
+    "codes",
+    "cli",
+    "developer-tools",
+    "rest",
+    "api"
+  ],
+  "author": "miasus-agentic",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/miasus-agentic/http-status-explorer.git"
+  }
+}
